@@ -4,6 +4,14 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Specification: TWV v1](https://img.shields.io/badge/Format-TWV%20v1.0-green.svg)](SPECIFICATION.md)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-tangram.techarts.cn%2Fwave-8a2be2.svg)](https://tangram.techarts.cn/wave)
+
+---
+
+## 🌐 Live Web Viewer Demo
+
+You can inspect, drag-and-drop, and interactively explore `.twv` and `.vcd` files directly in your web browser with zero installation:  
+👉 **[https://tangram.techarts.cn/wave](https://tangram.techarts.cn/wave)**
 
 ---
 
